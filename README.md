@@ -63,19 +63,19 @@ Para clonar e testar o pipeline preditivo na sua máquina, execute os passos aba
 git clone [https://github.com/SEU-USUARIO/desafio1-sctec.git](https://github.com/SEU-USUARIO/desafio1-sctec.git)
 cd desafio1-sctec
 
+### 2. Instale as dependências travadas:
+No terminal
+pip install -r requirements.txt
+
+### 3. Certifique-se de que a estrutura está organizada:
+O arquivo manutencao_preditiva.csv deve estar obrigatoriamente dentro da pasta data/. A estrutura deve ser essa:
+
 📁 desafio1-sctec
  ├── 📁 data
  │    └── manutencao_preditiva.csv
  ├── 📁 notebooks
  │    └── desafio.ipynb
  └── requirements.txt
-
-### 2. Instale as dependências travadas:
-No terminal
-pip install -r requirements.txt
-
-### 3. Certifique-se de que a estrutura está organizada:
-O arquivo manutencao_preditiva.csv deve estar obrigatoriamente dentro da pasta data/. 
 
 ### 4. Execute o arquivo principal: Abra a pasta notebooks/ e execute o arquivo desafio.ipynb
 Lembre-se: houve uma divisão de célular que, a depender de configuração pessoal, pode impactar a execução integral da aplicação.
