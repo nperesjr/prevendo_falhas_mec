@@ -60,7 +60,7 @@ Para clonar e testar o pipeline preditivo na sua máquina, execute os passos aba
 
 ### 1. Clonar o Repositório
 ```bash
-git clone [https://github.com/SEU-USUARIO/desafio1-sctec.git](https://github.com/SEU-USUARIO/desafio1-sctec.git)
+git clone [https://github.com/nperesjr/prevendo_falhas_mec.git](https://github.com/nperesjr/prevendo_falhas_mec.git)
 cd desafio1-sctec
 
 ### 2. Instale as dependências travadas:
