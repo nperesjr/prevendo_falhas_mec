@@ -5,6 +5,9 @@
 
 Google Drive: https://drive.google.com/drive/folders/11aLDcwU3vaxfzBguo7NZGhNJLlaL4GGH?usp=sharing
 
+---
+## Resumo
+
 
 Este repositório contém a solução completa para o desenvolvimento de um **Pipeline Preditivo** focado em manutenção preditiva dentro de um parque fabril monitorado por sensores. O objetivo principal do projeto é prever quebras mecânicas em equipamentos antes que elas ocorram, evitando paradas inesperadas na linha de produção.
 
