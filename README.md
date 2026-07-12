@@ -1,6 +1,11 @@
 # 🛠️ Pipeline Preditivo para a Indústria 4.0: Previsão de Falhas Mecânicas
 # IA foi utilizada para a composição desse arquivo README.md
 
+## 📺 Vídeo Explicativo do Projeto
+
+Google Drive: https://drive.google.com/drive/folders/11aLDcwU3vaxfzBguo7NZGhNJLlaL4GGH?usp=sharing
+
+
 Este repositório contém a solução completa para o desenvolvimento de um **Pipeline Preditivo** focado em manutenção preditiva dentro de um parque fabril monitorado por sensores. O objetivo principal do projeto é prever quebras mecânicas em equipamentos antes que elas ocorram, evitando paradas inesperadas na linha de produção.
 
 A variável alvo do projeto é binária:
